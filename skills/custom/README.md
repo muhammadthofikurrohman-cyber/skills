@@ -15,3 +15,4 @@ Skill custom milik pemilik repo, diadaptasi untuk Muse. Katalog asli Codex ada d
 - `openai-gh-address-comments` — adaptasi skill resmi OpenAI (Apache-2.0)
 - `openai-jupyter-notebook` — adaptasi skill resmi OpenAI (Apache-2.0)
 - `openai-skill-creator` — adaptasi skill resmi OpenAI (Apache-2.0)
+- `muse-skill-manager` — inventaris read-only skill terpasang, cek kesehatan, dan panel manajemen
